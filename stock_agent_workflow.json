@@ -1,0 +1,16 @@
+ {
+      "parameters": {
+        "endpointUrl": "https://imperfectible-gilda-pseudoapoplectically.ngrok-free.dev/mcp",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.mcpClientTool",
+      "typeVersion": 1.2,
+      "position": [
+        -1008,
+        64
+      ],
+      "id": "de9aef29-5473-4010-ae6b-f941bdbf9e9a",
+      "name": "MCP Client"
+    },
+    {
+
